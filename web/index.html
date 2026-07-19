@@ -227,6 +227,73 @@
     .keys{ justify-content:flex-start; }
     .piano{ height:120px; }
   }
+  /* ---------- hero CTA ---------- */
+  .hero-cta{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:22px; }
+
+  /* ---------- showcase sections ---------- */
+  .section{ margin-top:64px; }
+  .section-head{ text-align:center; max-width:640px; margin:0 auto 30px; }
+  .eyebrow{ display:inline-block; font-size:12px; font-weight:700; letter-spacing:2px; text-transform:uppercase;
+    color:var(--accent); margin-bottom:12px; }
+  .section-head h2{ font-family:var(--font-display); font-size:clamp(28px,4.4vw,42px); font-weight:700;
+    letter-spacing:-1px; line-height:1.05; margin:0 0 12px;
+    background:linear-gradient(120deg,#fff,#c9d4e2); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+  .section-head .lead{ color:var(--mut); font-size:15.5px; line-height:1.6; margin:0; }
+
+  .feat-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(258px,1fr)); gap:16px; }
+  .feat{ background:linear-gradient(180deg,var(--panel2),var(--panel)); border:1px solid var(--line);
+    border-radius:var(--radius); padding:22px; transition:transform .2s var(--ease),border-color .2s var(--ease); }
+  .feat:hover{ transform:translateY(-4px); border-color:var(--line2); }
+  .feat .ic{ width:44px; height:44px; border-radius:12px; display:flex; align-items:center; justify-content:center;
+    background:radial-gradient(120% 120% at 30% 20%,rgba(90,209,196,.22),rgba(122,162,255,.10));
+    border:1px solid rgba(90,209,196,.25); margin-bottom:15px; }
+  .feat .ic svg{ width:22px; height:22px; stroke:var(--accent); fill:none; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; }
+  .feat h3{ font-family:var(--font-display); font-size:17px; font-weight:600; margin:0 0 8px; color:var(--txt); }
+  .feat p{ color:var(--mut); font-size:13.5px; line-height:1.6; margin:0; }
+  .feat p b{ color:var(--accent); font-weight:600; }
+
+  .pills{ display:flex; flex-wrap:wrap; gap:9px; justify-content:center; margin-top:26px; }
+  .pill{ font-size:12.5px; font-weight:600; color:var(--txt); background:rgba(122,162,255,.08);
+    border:1px solid var(--line2); border-radius:999px; padding:8px 15px; display:inline-flex; align-items:center; gap:8px; }
+  .pill .d{ width:7px; height:7px; border-radius:50%; background:var(--accent); box-shadow:0 0 8px var(--accent); }
+
+  /* Built with Claude callout */
+  .claude-card{ position:relative; text-align:center; border-radius:24px; padding:44px 30px;
+    background:radial-gradient(140% 130% at 50% -20%,rgba(122,162,255,.14),rgba(20,26,34,.6)); overflow:hidden;
+    border:1px solid var(--line); box-shadow:0 30px 80px -40px rgba(0,0,0,.8); }
+  .claude-card::before{ content:""; position:absolute; inset:0; border-radius:24px; padding:1px;
+    background:linear-gradient(120deg,rgba(122,162,255,.6),transparent 35%,transparent 65%,rgba(185,140,255,.5));
+    -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0); -webkit-mask-composite:xor; mask-composite:exclude; pointer-events:none; }
+  .claude-glyph{ width:58px; height:58px; margin:0 auto 18px; border-radius:16px; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(180deg,#da7756,#bd5d3a); box-shadow:0 10px 30px -8px rgba(218,119,86,.55); }
+  .claude-glyph svg{ width:34px; height:34px; }
+  .claude-card h2{ font-family:var(--font-display); font-size:clamp(24px,3.8vw,34px); font-weight:700; letter-spacing:-.6px; margin:0 0 14px; }
+  .claude-card p{ color:var(--mut); font-size:15px; line-height:1.7; max-width:620px; margin:0 auto; }
+  .claude-card p b{ color:var(--txt); font-weight:600; }
+
+  /* buttons for CTAs */
+  .btn{ display:inline-flex; align-items:center; gap:9px; text-decoration:none; font-family:var(--font-body);
+    font-size:14.5px; font-weight:600; padding:12px 22px; border-radius:12px; transition:all .18s var(--ease); cursor:pointer; }
+  .btn svg{ width:18px; height:18px; }
+  .btn-solid{ background:linear-gradient(180deg,var(--accent),var(--accent-deep)); color:#042420; border:0;
+    box-shadow:0 10px 30px -10px rgba(90,209,196,.6); }
+  .btn-solid:hover{ filter:brightness(1.06); transform:translateY(-2px); }
+  .btn-ghost{ background:#10161e; color:var(--txt); border:1px solid var(--line2); }
+  .btn-ghost:hover{ border-color:var(--accent2); transform:translateY(-2px); }
+  .btn-ghost.sm{ padding:9px 16px; font-size:13px; }
+
+  /* repo card */
+  .repo-card{ background:linear-gradient(180deg,var(--panel2),var(--panel)); border:1px solid var(--line);
+    border-radius:22px; padding:30px; display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap; }
+  .repo-card .rc-l{ display:flex; align-items:center; gap:18px; }
+  .repo-card .rc-mark{ width:52px; height:52px; flex-shrink:0; color:var(--txt); }
+  .repo-card .rc-mark svg{ width:52px; height:52px; fill:currentColor; }
+  .repo-card .rc-path{ font-family:var(--font-display); font-size:19px; font-weight:600; color:var(--txt); }
+  .repo-card .rc-sub{ color:var(--mut); font-size:13.5px; margin-top:3px; }
+  .repo-card .rc-r{ display:flex; gap:10px; flex-wrap:wrap; }
+
+  @media (max-width:640px){ .repo-card{ flex-direction:column; align-items:flex-start; } .repo-card .rc-r{ width:100%; } .repo-card .rc-r .btn{ flex:1; justify-content:center; } }
+
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{ animation-duration:.001s !important; animation-iteration-count:1 !important; }
     .reveal{ opacity:1; transform:none; }
@@ -245,6 +312,13 @@
     <h1 class="wordmark">MIDI Follow</h1>
     <p class="tagline reveal d2">Play a solo. The chords follow your harmony, in key, bar by bar.</p>
     <p class="subline reveal d2">No DAW, no install. Just press Start and play.</p>
+    <div class="hero-cta reveal d3">
+      <a class="btn btn-ghost sm" href="#tech">See how it works</a>
+      <a class="btn btn-ghost sm" href="https://github.com/barmoshe/midi-agent" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        View on GitHub
+      </a>
+    </div>
   </header>
 
   <section class="stage reveal d3">
@@ -310,9 +384,100 @@
     </div>
   </div>
 
+  <section class="section reveal" id="tech">
+    <div class="section-head">
+      <span class="eyebrow">Under the hood</span>
+      <h2>How it actually follows you</h2>
+      <p class="lead">No black box and no cloud round-trip. The chords you hear come from a small, transparent music-theory engine that reads what you play and answers in real time.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg></div>
+        <h3>Symbolic MIDI, not audio</h3>
+        <p>MIDI in, MIDI out. The agent answers with real notes you can edit in your DAW, never pre-rendered audio loops.</p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
+        <h3>No GPU, no API key</h3>
+        <p>The default engine is pure music theory: transpose, mirror, arpeggiate and harmonize your phrase, snapped to the key. <b>The no-GPU path is the product, not a degraded mode.</b></p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0116 0"/><path d="M7 12a5 5 0 0110 0"/><path d="M10 12a2 2 0 014 0"/></svg></div>
+        <h3>It listens, then follows</h3>
+        <p>A recency-weighted histogram of your notes scores every diatonic chord for fit, adds a voice-leading bias, and holds with hysteresis so the harmony tracks you instead of looping.</p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="4"/><path d="M11 12l8 8M17 18l2-2M15 20l2-2"/></svg></div>
+        <h3>It finds your key</h3>
+        <p>Krumhansl-Schmuckler key profiles estimate the key from the first seconds of your playing, or you can pin it yourself.</p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4-3 7-7 8-4-1-7-4-7-8V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>The same engine, verified</h3>
+        <p>The Python harmony core was ported to JavaScript and proven bit-for-bit against <b>3633 of 3633</b> golden vectors. The demo above is that exact engine.</p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M7 8h11l-3-3M17 16H6l3 3"/></svg></div>
+        <h3>Turn-taking, four modes</h3>
+        <p>Beyond follow-along there is a turn-taking responder, an evolving backing arranger, and an experimental neural engine, all behind one clean seam.</p>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill"><span class="d"></span>Two virtual MIDI ports</span>
+      <span class="pill"><span class="d"></span>Three threads, zero asyncio</span>
+      <span class="pill"><span class="d"></span>Phrase-level, not sub-20ms</span>
+      <span class="pill"><span class="d"></span>Python 3.10+, mido + rtmidi</span>
+    </div>
+  </section>
+
+  <section class="section reveal" id="claude">
+    <div class="claude-card">
+      <div class="claude-glyph"><svg viewBox="0 0 24 24" stroke="#fff" stroke-width="1.7" stroke-linecap="round" fill="none"><line x1="12" y1="3" x2="12" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/><line x1="18.4" y1="5.6" x2="5.6" y2="18.4"/></svg></div>
+      <span class="eyebrow">Built with Claude</span>
+      <h2>Designed, built, and tested by Claude</h2>
+      <p>Every layer of this project, from the engineering design and the real-time three-thread architecture to the harmony math, this browser demo, and the offline test suite, was built by <b>Claude, Anthropic's AI</b>, working as an autonomous coding agent. That includes the roughly 270-line Python to JavaScript port that matches the original bit-for-bit, and <b>70 tests that stay green</b> with no hardware attached.</p>
+      <div class="pills">
+        <span class="pill"><span class="d"></span>70 tests green, offline</span>
+        <span class="pill"><span class="d"></span>3633 / 3633 golden vectors</span>
+        <span class="pill"><span class="d"></span>Apache-2.0</span>
+        <span class="pill"><span class="d"></span>Zero API keys to run</span>
+      </div>
+      <div class="hero-cta" style="margin-top:26px">
+        <a class="btn btn-solid" href="https://claude.com/claude-code" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" stroke="#042420" stroke-width="1.9" stroke-linecap="round" fill="none"><line x1="12" y1="4" x2="12" y2="20"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="6.5" y1="6.5" x2="17.5" y2="17.5"/><line x1="17.5" y1="6.5" x2="6.5" y2="17.5"/></svg>
+          Made with Claude Code
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="repo">
+    <div class="section-head">
+      <span class="eyebrow">Open source</span>
+      <h2>Explore the code</h2>
+      <p class="lead">The engine, the tests, the design docs, and this site all live in one public repository.</p>
+    </div>
+    <div class="repo-card">
+      <div class="rc-l">
+        <div class="rc-mark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></div>
+        <div>
+          <div class="rc-path">barmoshe / midi-agent</div>
+          <div class="rc-sub">Live MIDI Agent, a turn-taking AI musician for your DAW</div>
+        </div>
+      </div>
+      <div class="rc-r">
+        <a class="btn btn-solid" href="https://github.com/barmoshe/midi-agent" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="#042420" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          View repository
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/barmoshe/midi-agent/blob/main/design.md" target="_blank" rel="noopener">Read the design</a>
+      </div>
+    </div>
+  </section>
+
   <footer class="reveal d5">
     <p class="trust">The harmony engine is the same one verified against the Python tests.</p>
-    <p>Part of the <a href="https://github.com/barmoshe/midi-agent" target="_blank" rel="noopener">Live MIDI Agent</a> &mdash; a turn-taking AI musician that answers in editable MIDI, inside your DAW.</p>
+    <p>Part of the <a href="https://github.com/barmoshe/midi-agent" target="_blank" rel="noopener">Live MIDI Agent</a>, a turn-taking AI musician that answers in editable MIDI, inside your DAW.</p>
     <div class="foot-keys"><kbd>A</kbd><kbd>W</kbd><kbd>S</kbd><kbd>E</kbd><kbd>D</kbd><kbd>F</kbd><kbd>T</kbd><kbd>G</kbd><kbd>Y</kbd><kbd>H</kbd><kbd>U</kbd><kbd>J</kbd><kbd>K</kbd></div>
   </footer>
 </div>
